@@ -1,0 +1,140 @@
+/* Reset simple */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header principal */
+.main-header {
+    width: 100%;
+    padding: 15px 40px;
+    background-color: #1a1a1a;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* Menu */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f0c040;
+}
+
+/* Bouton */
+.cta {
+    padding: 8px 18px;
+    background: #f0c040;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #1a1a1a;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.cta:hover {
+    background: #d7a737;
+}
+
+
+.hero-section{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.hero-section img{
+    max-width: 250px;
+    border-radius: 20px;
+}
+
+/* ----- FOOTER ----- */
+
+.footer {
+    background: rgba(10, 10, 10, 0.9);
+    padding: 50px 40px 20px;
+    color: white;
+    margin-top: 100px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section h3,
+.footer-section h4 {
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.footer-logo {
+    font-size: 1.6rem;
+}
+
+.footer-desc {
+    max-width: 280px;
+    line-height: 1.6;
+    opacity: 0.85;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.85);
+    transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #f0c040;
+}
+
+/* Bottom text */
+.footer-bottom {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+/* ----- Responsive ----- */
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-desc {
+        margin: auto;
+    }
+}
